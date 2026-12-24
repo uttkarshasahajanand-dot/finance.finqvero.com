@@ -1,1 +1,1 @@
-No Content: https: //quizvexa.com/games/bemillionaire/offlineClient.js
+No Content: https: //finqvero.com/games/bemillionaire/offlineClient.js
